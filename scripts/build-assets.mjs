@@ -26,6 +26,7 @@ const jsFiles = [
   'js/header-manager.js',
   'js/github-projects-manager.js',
   'js/footer-manager.js',
+  'js/visitor-notifier.js',
   'js/main.js'
 ];
 
@@ -35,6 +36,20 @@ function readJson(path) {
 
 function normalizeBaseUrl(config) {
   return String(config.site?.seo?.base_url || '').replace(/\/$/, '');
+}
+
+function basePathFromUrl(config) {
+  const baseUrl = normalizeBaseUrl(config);
+  if (!baseUrl) {
+    return '/';
+  }
+
+  try {
+    const pathname = new URL(baseUrl).pathname.replace(/\/$/, '');
+    return pathname ? `${pathname}/` : '/';
+  } catch (error) {
+    return '/';
+  }
 }
 
 function buildBundles() {
@@ -55,6 +70,7 @@ function buildBundles() {
 
 function buildManifest(config) {
   const seo = config.site?.seo || {};
+  const basePath = basePathFromUrl(config);
   const icons = [
     { src: 'assets/favicons/favicon-192x192.png', sizes: '192x192', type: 'image/png' },
     { src: 'assets/favicons/favicon-512x512.png', sizes: '512x512', type: 'image/png' }
@@ -64,8 +80,8 @@ function buildManifest(config) {
     name: config.site?.title || config.header?.greeting || 'Developer Portfolio',
     short_name: config.header?.greeting || config.site?.title || 'Portfolio',
     description: seo.description || config.site?.description || 'Developer portfolio',
-    start_url: '/',
-    scope: '/',
+    start_url: basePath,
+    scope: basePath,
     display: 'standalone',
     background_color: '#f8fafc',
     theme_color: '#2563eb'

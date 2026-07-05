@@ -7,79 +7,161 @@
     "github_projects": true
   },
   "site": {
-    "title": "Yashraj Nayak",
-    "description": "Developer Portfolio",
+    "title": "Ahmed Zahid",
+    "description": "Senior Oracle APEX and AI systems developer portfolio",
     "seo": {
-      "title": "Yashraj Nayak - Developer Portfolio",
-      "description": "Developer Portfolio of Yashraj Nayak - Program Manager at GitHub Developer Relations",
-      "keywords": "developer, portfolio, github, developer relations",
-      "author": "Yashraj Nayak",
-      "og_image": "https://avatars.githubusercontent.com/yashrajnayak?s=512",
-      "og_image_alt": "Profile photo of Yashraj Nayak",
+      "title": "Ahmed Zahid - Senior Oracle APEX and AI Systems Developer",
+      "description": "Portfolio of Ahmed Zahid, a Senior Oracle APEX Developer building Oracle, PL/SQL, HR analytics, project management, AI 3D training, reporting, and enterprise workflow systems.",
+      "keywords": "Ahmed Zahid, Oracle APEX Developer, PL/SQL Developer, Oracle Forms, Oracle Reports, Oracle EBS, ORDS, AI 3D Trainer, HR Dashboard, Saudi Arabia",
+      "author": "Ahmed Zahid",
+      "og_image": "assets/profile/ahmed-zahid-linkedin.jpg",
+      "og_image_alt": "Ahmed Zahid profile photo",
       "twitter_card": "summary_large_image",
-      "base_url": "https://yashrajnayak.dev"
+      "base_url": "https://ahmed78978.github.io/portfolio",
+      "lastmod": "2026-07-05"
     }
   },
   "header": {
-    "greeting": "Yashraj Nayak",
-    "tagline": "Developer and People Person."
+    "greeting": "Ahmed Zahid",
+    "tagline": "Senior Oracle APEX Developer building enterprise systems, analytics, and AI tools.",
+    "profile_image": "assets/profile/ahmed-zahid-linkedin.jpg",
+    "highlights": [
+      "Oracle APEX + PL/SQL",
+      "Enterprise HR and workflow systems",
+      "AI-assisted 3D training tools",
+      "Rabigh, Saudi Arabia"
+    ],
+    "stats": [
+      {
+        "value": "30%",
+        "label": "manual work reduction"
+      },
+      {
+        "value": "$100K",
+        "label": "estimated annual savings"
+      },
+      {
+        "value": "70%",
+        "label": "faster engineering calculations"
+      },
+      {
+        "value": "35%",
+        "label": "operational efficiency gain"
+      }
+    ]
   },
   "social_links": [
     {
       "name": "GitHub",
-      "url": "https://github.com/yashrajnayak",
+      "url": "https://github.com/Ahmed78978",
       "icon": "github",
       "required": true
     },
     {
       "name": "LinkedIn",
-      "url": "https://www.linkedin.com/in/yashrajnayak/",
-      "icon": "linkedin"
+      "url": "https://www.linkedin.com/in/engineer-ahmed-zahid/",
+      "icon": "linkedin",
+      "required": true
+    },
+    {
+      "name": "Email",
+      "url": "mailto:ahmedzahidkamal78978@gmail.com",
+      "icon": "email"
+    },
+    {
+      "name": "Phone",
+      "url": "tel:+966505634907",
+      "icon": "website"
     }
   ],
-  "github_username": "yashrajnayak",
+  "github_username": "Ahmed78978",
   "about": {
     "paragraphs": [
-      "My community journey began as a Microsoft Student Partner during university, where I represented India at a worldwide summit at Microsoft HQ. Over the past 8 years, I've built and scaled developer communities that have reached hundreds of thousands of tech enthusiasts.",
-      "Currently working as Program Manager at GitHub Developer Relations, where I help spark creativity and excitement around GitHub while finding new ways to connect with developers worldwide."
+      "I build the kind of internal systems that quietly make companies faster: Oracle APEX applications, PL/SQL automation, HR dashboards, approval workflows, reporting layers, and AI-assisted training tools that turn messy operations into reliable software.",
+      "My strongest work sits at the intersection of enterprise data and practical user experience. I have built HR KPI and competency systems, emergency response tools, Oracle-backed dashboards, project management workflows, fraud reporting, QR-code flows, JasperReports outputs, and 3D AI training interfaces.",
+      "Recruiters usually see Oracle APEX listed as a skill. My portfolio is meant to show the next layer: I can design the database, build the workflow, secure the app, connect APIs, ship reports, support production users, and explain the business impact."
     ]
   },
   "projects": {
-    "title": "Latest Projects",
+    "title": "Flagship Work",
     "items": [
       {
-        "name": "GitHub Constellation 2024",
-        "date": "June 12, 2024",
+        "name": "AI Interactive 3D Trainer",
+        "date": "2026",
         "description": [
-          "GitHub's developer conference featuring a keynote by GitHub CEO Thomas Dohmke, 20+ speakers and 900+ in-person attendees.",
-          "Collaborated with external agencies and multiple teams within organization.",
-          "Managed end-to-end execution, including website management, venue logistics, emceeing, speakers and attendee engagement."
+          "Built an AI-assisted 3D training platform with React, TypeScript, Three.js, FastAPI, SQLAlchemy, mesh upload, part segmentation, lesson builder, quizzes, and interactive part behavior.",
+          "Integrated local AI workflows with Ollama vision/text models, SAM/P3-SAM-style segmentation, mesh processing, part recognition, confidence scoring, and procedural lesson generation.",
+          "Designed the product around real training workflows: upload a model, identify interactive parts, generate lesson steps, preview quizzes, and teach equipment operation in 3D."
         ],
-        "picture": "assets/projects/GitHub_Constellation_2024.jpeg"
-      },
-      {
-        "name": "GitTogether Meetups Automation System",
-        "date": "2024",
-        "description": [
-          "4-stage GitHub Actions pipeline with multi-repository orchestration and API integration",
-          "Automated issue creation, assignment, and lifecycle management with 80% reduction in manual overhead",
-          "Tech Stack: Node.js, GitHub Actions, GraphQL/REST APIs, YAML configuration management"
-        ],
-        "picture": "assets/projects/GitTogether_Meetups_Automation_System.png"
-      },
-      {
-        "name": "GitTogethers Registration Web Platform",
-        "date": "2024",
-        "description": [
-          "Modern responsive web application for developer event registration and check-in management",
-          "GitHub API integration with smart event filtering, form validation, and mobile optimization",
-          "Tech Stack: Vanilla JavaScript (ES6), jQuery, CSS Grid/Flexbox, GitHub API"
-        ],
-        "picture": "assets/projects/GitTogethers_Registration_Web_Platform.png",
+        "picture": "assets/projects/ai-3d-trainer.png",
         "link": {
-          "url": "https://gittogethers.github.io/",
-          "title": "View Live Demo"
+          "url": "https://github.com/Ahmed78978",
+          "title": "GitHub Profile"
         }
+      },
+      {
+        "name": "EWA Project Management System",
+        "date": "2026",
+        "description": [
+          "Built an Oracle-backed enterprise project management system designed around Oracle APEX-style workflows, EWA's HR hierarchy, and a structured application schema.",
+          "Included HR-backed authentication, hierarchy-based project approvals, department-aware visibility, cross-department invitations, granular permissions, tasks, kanban, milestones, files, tickets, notifications, reports, chat, direct messages, and admin screens.",
+          "Designed bilingual English/Arabic UI patterns with RTL-ready layouts, PL/SQL-ready data structures, reporting views, audit trails, organization hierarchy, and email/password workflows."
+        ],
+        "picture": "assets/projects/ewa-project-management.png"
+      },
+      {
+        "name": "Oracle-Backed HR Analytics Dashboard",
+        "date": "2026",
+        "description": [
+          "Built an Oracle-backed HR analytics dashboard with APEX-ready data structures, live reporting flows, and workbook fallback mode.",
+          "Covered workforce overview, payroll, hiring and turnover, compliance risk, employee details, leaver details, map markers, removable filter chips, expandable visuals, and five-second data refresh.",
+          "Added admin search, add, and update flows protected by HR authentication, server-side validation, controlled field updates, sessions, CSRF protection, and Oracle migration scripts."
+        ],
+        "picture": "assets/projects/hr-analytics-dashboard.png"
+      },
+      {
+        "name": "HR KPI and Competency Evaluation Platform",
+        "date": "2024 - Present",
+        "description": [
+          "Built an Oracle APEX platform for employee KPI tracking, competency evaluation, approvals, scoring, and performance reporting.",
+          "Reduced manual administrative work and helped save an estimated $60,000 annually through workflow automation.",
+          "Used PL/SQL, SQL, Oracle APEX components, role-based access, and reporting screens for HR and management teams."
+        ],
+        "picture": "assets/projects/kpi-competency-system.png"
+      },
+      {
+        "name": "Health Emergency Management System",
+        "date": "2024 - Present",
+        "description": [
+          "Developed an emergency response system with real-time alerts, location tracking, QR code scanning, ID-card workflows, and JasperReports output.",
+          "Improved emergency response time by roughly 30% and overall operational efficiency by roughly 35%.",
+          "Automated key flows with PL/SQL and Oracle APEX while keeping reporting usable for non-technical operations teams."
+        ],
+        "picture": "assets/projects/visitor-intelligence.png"
+      },
+      {
+        "name": "Arc Flash and Quotation Automation",
+        "date": "2020 - 2024",
+        "description": [
+          "Automated engineering calculation and quotation workflows using Oracle APEX, PL/SQL, structured data validation, and reporting.",
+          "Reduced calculation time by roughly 70% and cut manual processing effort by roughly 50%.",
+          "Built testing and validation routines that resolved the majority of issues before implementation."
+        ],
+        "picture": "assets/projects/ewa-project-management.png",
+        "link": {
+          "url": "https://www.kaiengineers.com/",
+          "title": "Company Site"
+        }
+      },
+      {
+        "name": "Recruiter Visit Intelligence",
+        "date": "2026",
+        "description": [
+          "Added a static-site visit notification flow for this portfolio that captures page, referrer, browser language, timezone, device screen, and approximate IP-based city/country metadata.",
+          "Uses a free FormSubmit email workflow to send recruiter visit alerts to ahmedzahidkamal78978@gmail.com from GitHub Pages without a backend server.",
+          "Designed privacy-aware behavior: one event per browser session, local development skip, no browser GPS prompt, and approximate location only."
+        ],
+        "picture": "assets/projects/visitor-intelligence.png"
       }
     ]
   },
@@ -87,121 +169,125 @@
     "title": "Professional Experience",
     "jobs": [
       {
-        "company": "GitHub",
-        "role": "Program Manager, Developer Relations",
-        "date": "Mar 2024 - Present",
+        "company": "Energy and Water Academy",
+        "role": "Oracle APEX Developer",
+        "date": "Apr 2024 - Present",
         "responsibilities": [
-          "Successfully hosted GitHub Constellation 2024, 900+ developer conference in Bengaluru, India",
-          "Growing key programs like the Global Meetups Program and 1st party events such as GitHub Universe Recap and GitHub Connect India",
-          "Scaling GitTogethers in India, developer meetups led by local community experts and powered by GitHub. Hosting 4 premier developer meetups every month in Bengaluru, Delhi NCR, Hyderabad, and Mumbai. Featured over 90 speakers and engaged more than 2,000 of India's most active developers, bringing them closer to the GitHub ecosystem"
+          "Develop and maintain Oracle APEX applications for enterprise workflows, reporting, HR operations, project management, and emergency-response processes.",
+          "Delivered automation that reduced manual labor costs by roughly 30%, with estimated annual savings of $100,000.",
+          "Built HR KPI, competency, alerting, QR scanning, location tracking, ID-card, JasperReports, and Oracle-backed dashboard capabilities."
         ],
-        "logo": "assets/logos/GitHub_Logo.png",
-        "logo_dark": "assets/logos/GitHub_Logo_White.png"
+        "logo": "assets/company/ewa-logo.png",
+        "logo_dark": "assets/company/ewa-logo.png"
       },
       {
-        "company": "ANSR",
-        "role": "Senior Community Manager",
-        "date": "Mar 2023 - Feb 2024",
+        "company": "Telco Test",
+        "role": "Oracle APEX Developer",
+        "date": "Sep 2022 - Apr 2024",
         "responsibilities": [
-          "Built community programs from scratch, reaching 6,000+ active developers in 8 months",
-          "Hosted 20 successful tech events with 3,000+ attendees (React-n-Roll Meetups, Women in Tech Mixers)",
-          "Advocated for community needs within the GCC ecosystem"
+          "Developed Oracle APEX reporting and data-analysis applications supporting fraud detection and telecom operations.",
+          "Optimized PL/SQL scripts and statistical workflows, reducing QR generation errors by roughly 30%.",
+          "Improved fraud visibility and reporting quality, contributing to stronger operational security outcomes."
         ],
-        "logo": "assets/logos/ANSR_Logo.png",
-        "logo_dark": "assets/logos/ANSR_Logo_White.png"
+        "logo": "assets/company/telco-test-logo.svg",
+        "logo_dark": "assets/company/telco-test-logo.svg"
       },
       {
-        "company": "OutSystems",
-        "role": "APAC Community Growth Manager",
-        "date": "Mar 2021 - Feb 2023",
+        "company": "K&A Engineering",
+        "role": "Oracle APEX and PL/SQL Developer",
+        "date": "Mar 2020 - Apr 2024",
         "responsibilities": [
-          "Expanded global community programs throughout Asia-Pacific",
-          "Led initiatives like #14DaysOfOutSystems Challenge and OutSystems Student Accelerator",
-          "Supported OutSystems User Group organizers across APAC to build strong local communities"
+          "Automated Arc flash calculation and quotation workflows with Oracle APEX and PL/SQL.",
+          "Reduced calculation time by roughly 70% and improved process efficiency through data-driven automation.",
+          "Created validation and testing routines for automated systems, resolving most issues before production release."
         ],
-        "logo": "assets/logos/OutSystems_Logo.png",
-        "logo_dark": "assets/logos/OutSystems_Logo_White.png"
-      },
-      {
-        "company": "Progate",
-        "role": "India Community Manager",
-        "date": "Jun 2018 - Feb 2021",
-        "responsibilities": [
-          "Helped this Japanese coding learning platform to grow userbase to 200,000+ learners in India",
-          "Established Community Partnership with Hacktoberfest 2020 and other non-profits",
-          "Organized 30+ Learning Jams across major Indian cities",
-          "Reached 6,000+ high school students through Hour of Code™ 2018 Campaign"
-        ],
-        "logo": "assets/logos/Progate_Logo.png",
-        "logo_dark": "assets/logos/Progate_Logo_White.png"
-      },
-      {
-        "company": "Skillenza",
-        "role": "Community Manager",
-        "date": "Aug 2017 - Feb 2018",
-        "responsibilities": [
-          "Worked alongside teams from DigitalOcean, AWS, Digital Domain, Société Générale, etc to plan and execute developer events across the country (both online and offline)",
-          "Helped in the execution of Hack2Innovate 2017, series of 7 deep-tech hackathons while working with teams from T-Hub, Microsoft, NVIDIA and PwC",
-          "Handled Skillenza's student developer engagement and supported 25+ hackathons in different campuses across the country"
-        ],
-        "logo": "assets/logos/Skillenza_Logo.png",
-        "logo_dark": "assets/logos/Skillenza_Logo_White.png"
+        "logo": "assets/company/ka-engineering-logo.png",
+        "logo_dark": "assets/company/ka-engineering-logo.png"
       }
     ]
   },
   "skills": {
-    "title": "Skills & Technologies",
+    "title": "Skills and Technologies",
     "categories": [
       {
-        "name": "Technical",
+        "name": "Oracle and Enterprise Apps",
         "items": [
-          "JavaScript and C#",
+          "Oracle APEX",
+          "PL/SQL",
+          "SQL",
+          "Oracle Forms and Reports",
+          "Oracle EBS technical development",
+          "ORDS and REST APIs",
+          "JasperReports"
+        ]
+      },
+      {
+        "name": "AI and Full-Stack",
+        "items": [
+          "FastAPI",
           "React",
-          "CI/CD with GitHub Actions",
-          "Microsoft Azure",
-          "Technical Presentations"
+          "TypeScript",
+          "Three.js",
+          "Ollama vision/text workflows",
+          "SAM/P3-SAM-style segmentation",
+          "Python automation"
         ]
       },
       {
-        "name": "Developer Relations",
+        "name": "Business Systems",
         "items": [
-          "Program Management",
-          "Developer Engagement",
-          "Developer Advocacy",
-          "User Research and Feedback",
-          "Community Building"
+          "Workflow automation",
+          "KPI and competency systems",
+          "HR analytics dashboards",
+          "Project management platforms",
+          "Health emergency systems",
+          "Fraud analysis reporting",
+          "Role-based application security"
         ]
       },
       {
-        "name": "Certifications",
+        "name": "Data and Operations",
         "items": [
-          {
-            "name": "GitHub Foundations",
-            "url": "https://www.credly.com/badges/7754da79-07d9-4abe-9f9e-e0c9a84a34b4/"
-          },
-          {
-            "name": "GitHub Copilot",
-            "url": "https://www.credly.com/badges/370d77b0-13a0-45a7-92ae-3326f64786be/"
-          },
-          {
-            "name": "Meta Certified Community Manager",
-            "url": "https://www.credly.com/badges/9f1fd9c1-3469-47d0-ad43-2647f638d622/"
-          }
+          "Data modeling",
+          "Oracle migrations",
+          "Excel-to-Oracle sync",
+          "Performance tuning",
+          "Production support",
+          "API integration",
+          "Custom report generation"
+        ]
+      },
+      {
+        "name": "Languages",
+        "items": [
+          "English: C1",
+          "Arabic: limited speaking and reading",
+          "Urdu: native"
         ]
       }
     ]
   },
   "github_projects": {
-    "title": "Projects on GitHub",
-    "mode": "featured",
-    "topic": "featured",
+    "title": "Public GitHub Repositories",
+    "mode": "feed",
+    "source_url": "assets/github-repos.json",
     "max_repos": 6,
-    "excluded_repos": []
+    "excluded_repos": [
+      "rdptest1"
+    ]
+  },
+  "visitor_notifications": {
+    "enabled": true,
+    "endpoint": "https://formsubmit.co/ajax/ahmedzahidkamal78978@gmail.com",
+    "provider": "formsubmit",
+    "geolocation_endpoint": "https://ipwho.is/",
+    "subject": "New recruiter visited Ahmed Zahid portfolio"
   },
   "footer": {
     "show_social_links": true,
+    "show_source_code": false,
     "show_built_with": true,
-    "built_with_text": "Built with ❤️ using vanilla JavaScript",
-    "tagline": "Let's connect and build something amazing together!"
+    "built_with_text": "Built with vanilla JavaScript, generated project visuals, and serverless visit notifications.",
+    "tagline": "Open to Oracle APEX, PL/SQL, Forms/Reports, EBS, analytics, and AI systems roles across Saudi Arabia, GCC, and remote teams."
   }
 }

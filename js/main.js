@@ -7,6 +7,7 @@ import { SectionManager } from './section-manager.js';
 import { HeaderManager } from './header-manager.js';
 import { GitHubProjectsManager } from './github-projects-manager.js';
 import { FooterManager } from './footer-manager.js';
+import { VisitorNotifier } from './visitor-notifier.js';
 
 class PortfolioApp {
     constructor() {
@@ -18,6 +19,7 @@ class PortfolioApp {
         this.headerManager = new HeaderManager();
         this.githubProjectsManager = new GitHubProjectsManager();
         this.footerManager = new FooterManager();
+        this.visitorNotifier = new VisitorNotifier();
     }
 
     async init() {
@@ -40,6 +42,9 @@ class PortfolioApp {
 
             // Update footer section
             this.footerManager.updateFooterSection(config);
+
+            // Send an optional visit notification when a serverless endpoint is configured.
+            this.visitorNotifier.notify(config);
 
             // Initialize scroll controls and desktop disclosure defaults
             this.initScrollToTop();

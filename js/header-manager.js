@@ -4,10 +4,14 @@ export class HeaderManager {
     updateHeaderSection(config) {
         // Extract GitHub username for profile image
         const githubUsername = config.github_username || this.extractGithubUsername(config.social_links);
+        const profileImage = config.header?.profile_image;
+        const profileImg = document.querySelector('.profile-img');
         
         // Update profile image
-        if (githubUsername) {
-            document.querySelector('.profile-img').src = `https://avatars.githubusercontent.com/${githubUsername}?s=320`;
+        if (profileImg && profileImage) {
+            profileImg.src = profileImage;
+        } else if (profileImg && githubUsername) {
+            profileImg.src = `https://avatars.githubusercontent.com/${githubUsername}?s=320`;
         }
         
         // Update header text
@@ -16,6 +20,8 @@ export class HeaderManager {
 
         // Update social links
         this.updateSocialLinks(config);
+
+        this.updateHeroHighlights(config);
     }
 
     // Extract GitHub username from social links
@@ -48,6 +54,48 @@ export class HeaderManager {
 
         // Append all links at once
         socialLinks.appendChild(fragment);
+    }
+
+    updateHeroHighlights(config) {
+        const header = document.querySelector('header');
+        if (!header) return;
+
+        header.querySelector('.hero-highlights')?.remove();
+        header.querySelector('.hero-stats')?.remove();
+
+        if (Array.isArray(config.header?.highlights) && config.header.highlights.length > 0) {
+            const highlights = document.createElement('div');
+            highlights.className = 'hero-highlights';
+
+            config.header.highlights.forEach(item => {
+                const badge = document.createElement('span');
+                badge.textContent = item;
+                highlights.appendChild(badge);
+            });
+
+            header.appendChild(highlights);
+        }
+
+        if (Array.isArray(config.header?.stats) && config.header.stats.length > 0) {
+            const stats = document.createElement('div');
+            stats.className = 'hero-stats';
+
+            config.header.stats.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'hero-stat';
+
+                const value = document.createElement('strong');
+                value.textContent = item.value;
+
+                const label = document.createElement('span');
+                label.textContent = item.label;
+
+                card.append(value, label);
+                stats.appendChild(card);
+            });
+
+            header.appendChild(stats);
+        }
     }
 
     // Create individual social link element

@@ -47,8 +47,8 @@ export class FooterManager {
             });
         }
 
-        // Add Source Code link only in footer
-        if (config.github_username) {
+        // Add Source Code link only when explicitly enabled
+        if (config.footer.show_source_code && config.github_username) {
             const sourceCodeLink = this.createSocialLink({
                 name: 'Source Code',
                 url: `https://github.com/${config.github_username}/${config.github_username}.github.io`,

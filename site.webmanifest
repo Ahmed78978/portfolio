@@ -1,9 +1,9 @@
 {
-  "name": "Yashraj Nayak",
-  "short_name": "Yashraj Nayak",
-  "description": "Developer Portfolio of Yashraj Nayak - Program Manager at GitHub Developer Relations",
-  "start_url": "/",
-  "scope": "/",
+  "name": "Ahmed Zahid",
+  "short_name": "Ahmed Zahid",
+  "description": "Portfolio of Ahmed Zahid, a Senior Oracle APEX Developer building Oracle, PL/SQL, HR analytics, project management, AI 3D training, reporting, and enterprise workflow systems.",
+  "start_url": "/portfolio/",
+  "scope": "/portfolio/",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb"

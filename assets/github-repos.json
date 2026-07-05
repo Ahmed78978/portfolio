@@ -1,0 +1,56 @@
+[
+  {
+    "name": "simplytrends",
+    "description": "Python automation project for trend/data collection workflows and structured analysis.",
+    "url": "https://github.com/Ahmed78978/simplytrends",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["python", "automation", "data"]
+  },
+  {
+    "name": "Product-Management",
+    "description": "HTML product-management interface prototype for organizing project and product information.",
+    "url": "https://github.com/Ahmed78978/Product-Management",
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["html", "product-management", "ui"]
+  },
+  {
+    "name": "Python-CRM",
+    "description": "Python CRM project showing customer/data management workflows and backend application logic.",
+    "url": "https://github.com/Ahmed78978/Python-CRM",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["python", "crm", "business-app"]
+  },
+  {
+    "name": "taxes.ci.newark.nj.us",
+    "description": "Python scraping/automation work around public tax/property-style data workflows.",
+    "url": "https://github.com/Ahmed78978/taxes.ci.newark.nj.us",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["python", "automation", "data-extraction"]
+  },
+  {
+    "name": "Responsive-WP-Feature-Rating-Plugin",
+    "description": "Responsive WordPress feature rating plugin built in PHP for lightweight site feedback.",
+    "url": "https://github.com/Ahmed78978/Responsive-WP-Feature-Rating-Plugin-",
+    "language": "PHP",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["php", "wordpress", "plugin"]
+  },
+  {
+    "name": "Python-Old-Bots",
+    "description": "Archive of Python bot and automation experiments across data collection and task automation.",
+    "url": "https://github.com/Ahmed78978/Python-Old-Bots",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "topics": ["python", "bots", "automation"]
+  }
+]

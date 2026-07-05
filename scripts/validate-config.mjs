@@ -20,7 +20,9 @@ function checkAsset(path, value) {
   }
 }
 
-requireString('github_username', config.github_username);
+if (config.features?.github_projects !== false) {
+  requireString('github_username', config.github_username);
+}
 requireString('header.greeting', config.header?.greeting);
 requireString('header.tagline', config.header?.tagline);
 requireString('site.seo.title', config.site?.seo?.title);
