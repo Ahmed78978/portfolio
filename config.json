@@ -287,7 +287,7 @@
     "show_social_links": true,
     "show_source_code": false,
     "show_built_with": true,
-    "built_with_text": "Built with vanilla JavaScript, generated project visuals, and serverless visit notifications.",
+    "built_with_text": "Built with vanilla JavaScript, generated project visuals, and static email visit notifications.",
     "tagline": "Open to Oracle APEX, PL/SQL, Forms/Reports, EBS, analytics, and AI systems roles across Saudi Arabia, GCC, and remote teams."
   }
 }
